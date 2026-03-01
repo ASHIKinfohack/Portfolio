@@ -1,457 +1,684 @@
-<!DOCTYPE html>
+    <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ASHIK || Portfolio website</title>
+    <meta name="description" content="Ashik Kadhar - Professional AI & ML Engineer and Data Analyst Portfolio">
+    <meta name="keywords" content="AI Engineer, Machine Learning, Data Analyst, Portfolio">
+    <title>Ashik Kadhar | AI & ML Engineer | Data Analyst</title>
     <link rel="stylesheet" href="style.css">
     <!-- boxicon css link -->
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
     <!-- Link Swiper's CSS -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 </head>
 <body>
-    <div class="overlay"></div>
-    <header>
-        <a href="img/ashik.jpg" class="logo"><span>A</span>shik</a>
-        <ul class="navlist">
-            <li><a href="#home" class="active">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#portfolio">Portfolio</a></li>
-            <li><a href="#blog">Milestones</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <div class="right-header">
-            <a href="mailto:ashikkadhar.2020@gmail.com:" class="btn">Let's chat <i class='bx bx-message-dots' ></i></a>
-            <div class="menu-icon">
-                <div class="bar"></div>
+    <div class="overlay" aria-hidden="true"></div>
+    <header class="header" role="banner">
+        <nav class="navbar" role="navigation" aria-label="Main navigation">
+            <a href="#home" class="logo" aria-label="Home"><span>A</span>shik</a>
+            <ul class="navlist" role="menubar">
+                <li role="none"><a href="#home" class="active" role="menuitem">Home</a></li>
+                <li role="none"><a href="#about" role="menuitem">About</a></li>
+                <li role="none"><a href="#services" role="menuitem">Services</a></li>
+                <li role="none"><a href="#portfolio" role="menuitem">Portfolio</a></li>
+                <li role="none"><a href="#blog" role="menuitem">Milestones</a></li>
+                <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
+            </ul>
+            <div class="right-header">
+                <a href="mailto:ashikkadhar.2020@gmail.com" class="btn btn-primary" aria-label="Contact via email">Let's chat <i class='bx bx-message-dots' aria-hidden="true"></i></a>
+                <button class="menu-icon" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
             </div>
-        </div>
+        </nav>
     </header>
 
-    <section class="home" id="home">
-        <div class="hero-info">
-            <h3>Welcome To my World</h3>
-            <h1>Hi I'm Ashik</h1>
-
-            <div class="text-animate">
-                <h2>Fullstack Developer & Network Admin</h2>
-                
-            </div>
-
-            <p>I have a solid background in programming and network administration, and I'm eager to apply my skills to tackle real-world challenges and contribute to dynamic projects.</p>
-
-            <div class="btn-box">
-                <a href="mailto:ashikkadhar.2020@gmail.com" class="btn">Hire Me Now ! <i class='bx bx-right-arrow-alt' ></i></a>
-                <a href="img/resume.pdf" target="_blank" class="btn d-CV">Download CV <i class='bx bx-download'></i></a>
-            </div>
-
-            <div class="social-media">
-                <div class="bg-icon">
-                    <a href="https://www.linkedin.com/in/ashik-kadhar?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class='bx bxl-linkedin'></i></a>
-                    <span></span>
-                </div>
-
-                <div class="bg-icon">
-                    <a href="https://github.com/ASHIKinfohack"><i class='bx bxl-github'></i></a>
-                    <span></span>
-                </div>
-
-                <div class="bg-icon">
-                    <a href="https://www.instagram.com/ashik_miracz?utm_source=qr&igsh=OGU0MmVlOWVjOQ=="><i class='bx bxl-instagram'></i></a>
-                    <span></span>
-                </div>
-
-                
-            </div>
+    <section class="home" id="home" aria-label="Home section">
+        <!-- Floating AI/ML Icons Background -->
+        <div class="floating-icons">
+            <div class="floating-icon ai-icon" data-icon="ai"><i class='bx bx-brain'></i></div>
+            <div class="floating-icon ml-icon" data-icon="ml"><i class='bx bx-chip'></i></div>
+            <div class="floating-icon data-icon" data-icon="data"><i class='bx bx-bar-chart-alt-2'></i></div>
+            <div class="floating-icon neural-icon" data-icon="neural"><i class='bx bx-network-chart'></i></div>
+            <div class="floating-icon analytics-icon" data-icon="analytics"><i class='bx bx-line-chart'></i></div>
+            <div class="floating-icon code-icon" data-icon="code"><i class='bx bx-code-alt'></i></div>
+            <div class="floating-icon data-icon-2" data-icon="data2"><i class='bx bx-data'></i></div>
+            <div class="floating-icon chart-icon" data-icon="chart"><i class='bx bx-pie-chart-alt-2'></i></div>
         </div>
-        <div class="img-hero">
-            <img src="img/hero.png" alt="">
-            <div class="rotate-text">
-                <div class="text">
-                    <p>PYTHON FULSTACK DEVELOPER AND NETWORK ADMIN</p>
+        
+        <div class="hero-info">
+            <div class="hero-content-wrapper">
+                <div class="hero-text-content">
+                    <div class="hero-badge">
+                        <i class='bx bx-brain'></i>
+                        <span>AI & ML Specialist</span>
+                    </div>
+                    <p class="hero-greeting">Welcome To My World</p>
+                    <h1 class="hero-title">Hi, I'm <span class="gradient-text">Ashik</span></h1>
+
+                    <div class="text-animate">
+                        <h2 class="hero-subtitle">
+                            <i class='bx bx-chip'></i>
+                            AI & ML Engineer | Data Analyst
+                            <i class='bx bx-bar-chart-alt-2'></i>
+                        </h2>
+                    </div>
+
+                    <p class="hero-description">I have a solid background in AI, Machine Learning, and Data Analytics, and I'm eager to apply my skills to tackle real-world challenges and contribute to innovative AI-driven projects.</p>
+
+                    <div class="btn-box">
+                        <a href="mailto:ashikkadhar.2020@gmail.com" class="btn btn-primary">Hire Me Now <i class='bx bx-right-arrow-alt' aria-hidden="true"></i></a>
+                        <a href="img/resume.pdf" target="_blank" class="btn btn-secondary" download>Download CV <i class='bx bx-download' aria-hidden="true"></i></a>
+                    </div>
+
+                    <div class="social-media" aria-label="Social media links">
+                        <a href="https://www.linkedin.com/in/ashik-kadhar?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" 
+                           class="social-link" 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           aria-label="LinkedIn profile">
+                            <i class='bx bxl-linkedin' aria-hidden="true"></i>
+                        </a>
+                        <a href="https://github.com/ASHIKinfohack" 
+                           class="social-link" 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           aria-label="GitHub profile">
+                            <i class='bx bxl-github' aria-hidden="true"></i>
+                        </a>
+                        <a href="https://www.instagram.com/ashik_miracz?utm_source=qr&igsh=OGU0MmVlOWVjOQ==" 
+                           class="social-link" 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           aria-label="Instagram profile">
+                            <i class='bx bxl-instagram' aria-hidden="true"></i>
+                        </a>
+                    </div>
                 </div>
-                <span><i></i></span>
+                <div class="hero-about-img">
+                    <div class="image-3d-wrapper">
+                        <div class="image-3d-bg"></div>
+                        <div class="image-3d-bg-2"></div>
+                        <div class="image-3d-bg-3"></div>
+                        <img src="img/aboutMe.png" alt="About Ashik Kadhar" class="aboutHero" loading="lazy">
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <section class="about" id="about">
-        <div class="about-img">
-            <img src="img/aboutMe.png" alt="" class="aboutHero">
-            <div class="showcase-ring">
-                <img src="shapes/ring.png" class="ring">
-                <img src="shapes/circle.png" class="circle">
-            </div>
+    <section class="about" id="about" aria-label="About section">
+        <!-- Animated Icons in About Section -->
+        <div class="section-icons">
+            <div class="section-icon pulse-icon"><i class='bx bx-brain'></i></div>
+            <div class="section-icon rotate-icon"><i class='bx bx-chip'></i></div>
+            <div class="section-icon float-icon"><i class='bx bx-bar-chart-alt-2'></i></div>
+            <div class="section-icon pulse-icon" style="top: 60%; left: 5%; animation-delay: 1s;"><i class='bx bx-data'></i></div>
+            <div class="section-icon float-icon" style="bottom: 20%; right: 8%; animation-delay: 2s;"><i class='bx bx-line-chart'></i></div>
+            <div class="section-icon rotate-icon" style="top: 30%; right: 5%; animation-delay: 1.5s;"><i class='bx bx-network-chart'></i></div>
         </div>
+        
         <div class="about-content">
-            <h2 class="heading">About Me</h2>
-            <h3>Developer & Network admin</h3>
-            <p>As a Python Full Stack Developer and Network Administrator, I bring a strong foundation in programming and network administration, coupled with a passion for learning and applying these skills to real-world challenges. Eager to contribute my technical expertise to dynamic projects and further enhance my capabilities in both development and network administration.</p>
-            <div class="about-btn">
-                <button class="active">Main Skills</button>
-                <button>Awards</button>
-                <button>Education</button>
+            <div class="heading-with-icon">
+                <i class='bx bx-user'></i>
+                <h2 class="heading">About Me</h2>
+            </div>
+            <h3>
+                <i class='bx bx-chip'></i>
+                AI & ML Engineer | Data Analyst
+                <i class='bx bx-line-chart'></i>
+            </h3>
+            <p>As an AI & ML Engineer and Data Analyst, I bring a strong foundation in machine learning and data science, coupled with a passion for learning and applying these skills to real-world challenges. Eager to contribute my technical expertise to dynamic projects and further enhance my capabilities in AI/ML and data analytics.</p>
+            <div class="about-btn" role="tablist" aria-label="About sections">
+                <button class="active" role="tab" aria-selected="true" aria-controls="skills-panel">Main Skills</button>
+                <button role="tab" aria-selected="false" aria-controls="awards-panel">Awards</button>
+                <button role="tab" aria-selected="false" aria-controls="education-panel">Education</button>
             </div>
             <div class="content-btn">
-                <div class="content">
+                <div class="content" id="skills-panel" role="tabpanel" aria-labelledby="skills-tab">
                     <div class="text-box">
-                    <p>Python Fulstack Developer</p>
-                    <span>Internship at COAPPS</span>
-                </div>
-                <div class="text-box">
-                    <p>Networking</p>
-                    <span>Cisco Certified Network Associate(CCNA)</span>
-                </div>
-                <div class="text-box">
-                    <p>Graphical design</p>
-                    <span>Filmora,Figma,Adobe Illustrator,Canva</span>
-                </div>
+                        <p><i class='bx bx-brain'></i> AI & ML Engineer</p>
+                        <span>Internship at COAPPS</span>
+                    </div>
+                    <div class="text-box">
+                        <p><i class='bx bx-bar-chart-alt-2'></i> Data Analytics</p>
+                        <span>Python, Pandas, NumPy, Matplotlib, Seaborn</span>
+                    </div>
+                    <div class="text-box">
+                        <p><i class='bx bx-palette'></i> Graphical Design</p>
+                        <span>Filmora, Figma, Adobe Illustrator, Canva</span>
+                    </div>
                 </div>
 
-                <div class="content">
+                <div class="content" id="awards-panel" role="tabpanel" aria-labelledby="awards-tab" hidden>
                     <div class="text-box">
-                    <p>Hackathon</p>
-                    <span>Received certification from the DGP of Chennai for participation in the TN Police Hackathon, showcasing dedication to cybersecurity and innovation.</span>
-                </div>
-                <div class="text-box">
-                    <p>Project Expo</p>
-                    <span>Securing the 2nd prize at Periyar Maniyammai College</span>
-                </div>
-                <div class="text-box">
-                    <p>Hackathon</p>
-                    <span>Recognized as a finalist in the TN Police Hackathon, demonstrating excellence in innovation.</span>
-                </div>
+                        <p><i class='bx bx-trophy'></i> Hackathon</p>
+                        <span>Received certification from the DGP of Chennai for participation in the TN Police Hackathon, showcasing dedication to cybersecurity and innovation.</span>
+                    </div>
+                    <div class="text-box">
+                        <p><i class='bx bx-award'></i> Project Expo</p>
+                        <span>Securing the 2nd prize at Periyar Maniyammai College</span>
+                    </div>
+                    <div class="text-box">
+                        <p><i class='bx bx-medal'></i> Hackathon Finalist</p>
+                        <span>Recognized as a finalist in the TN Police Hackathon, demonstrating excellence in innovation.</span>
+                    </div>
                 </div>
 
-
-                <div class="content">
+                <div class="content" id="education-panel" role="tabpanel" aria-labelledby="education-tab" hidden>
                     <div class="text-box">
-                    <p>SSLC</p>
-                    <span>Oxford Matric Higher Secondary School</span>
-                </div>
-                <div class="text-box">
-                    <p>HSC(Maths,Physics,ComputerScience)</p>
-                    <span>Oxford Matric Higher Secondary School</span>
-                </div>
-                <div class="text-box">
-                    <p>Bachelor's Degree in Information Technology</p>
-                    <span>Kongunadu College Of Engineering And Technology</span>
-                </div>
+                        <p>SSLC</p>
+                        <span>Oxford Matric Higher Secondary School</span>
+                    </div>
+                    <div class="text-box">
+                        <p>HSC (Maths, Physics, Computer Science)</p>
+                        <span>Oxford Matric Higher Secondary School</span>
+                    </div>
+                    <div class="text-box">
+                        <p>Bachelor's Degree in Information Technology</p>
+                        <span>Kongunadu College Of Engineering And Technology</span>
+                    </div>
                 </div>
             </div>
             <div class="cvContent">
-                <a href="img/resume.pdf" target="_blank" class="btn d-CV">Download CV <i class='bx bx-download'></i></a>
+                <a href="img/resume.pdf" target="_blank" class="btn btn-secondary" download>Download CV <i class='bx bx-download' aria-hidden="true"></i></a>
             </div>
         </div>
     </section>
 
-    <section class="services" id="services">
+    <section class="services" id="services" aria-label="Services section">
+        <!-- Background Icons -->
+        <div class="section-icons">
+            <div class="section-icon float-icon"><i class='bx bx-brain'></i></div>
+            <div class="section-icon pulse-icon"><i class='bx bx-network-chart'></i></div>
+            <div class="section-icon rotate-icon" style="top: 20%; right: 10%; animation-delay: 1s;"><i class='bx bx-data'></i></div>
+            <div class="section-icon float-icon" style="bottom: 15%; left: 8%; animation-delay: 2s;"><i class='bx bx-line-chart'></i></div>
+            <div class="section-icon pulse-icon" style="top: 50%; left: 5%; animation-delay: 1.5s;"><i class='bx bx-pie-chart-alt-2'></i></div>
+            <div class="section-icon rotate-icon" style="bottom: 30%; right: 5%; animation-delay: 2.5s;"><i class='bx bx-trending-up'></i></div>
+        </div>
+        
         <div class="main-text">
-            <h2 class="heading">My Services</h2>
-            <span>What i will do for you</span>
+            <div class="heading-with-icon">
+                <i class='bx bx-briefcase'></i>
+                <h2 class="heading">My Services</h2>
+            </div>
+            <span class="subtitle">What I Will Do For You</span>
         </div>
 
         <div class="allServices">
-            <div class="servicesItem">
+            <article class="servicesItem">
+                <div class="professional-shape shape-1"></div>
                 <div class="icon-services">
-                    <i class='bx bx-layer' ></i>
-                    <span></span>
+                    <i class='bx bx-code-alt' aria-hidden="true"></i>
+                    <span class="icon-bg" aria-hidden="true"></span>
+                    <div class="icon-ripple"></div>
                 </div>
-                <h3>NETWORK ADMIN</h3>
-                
-                
-            </div>
-
-            <div class="servicesItem">
-                <div class="icon-services">
-                    <i class='bx bx-code-alt' ></i>
-                    <span></span>
+                <h3>AI & ML Development</h3>
+                <p>Building intelligent systems and machine learning models to solve complex business problems and drive innovation.</p>
+                <div class="service-icons">
+                    <i class='bx bx-chip'></i>
+                    <i class='bx bx-network-chart'></i>
+                    <i class='bx bx-data'></i>
                 </div>
-                <h3>Fullstack Development</h3>
-               
-                
-            </div>
+            </article>
 
-            <div class="servicesItem">
+            <article class="servicesItem">
+                <div class="professional-shape shape-2"></div>
                 <div class="icon-services">
-                    <i class='bx bx-desktop' ></i>
-                    <span></span>
+                    <i class='bx bx-desktop' aria-hidden="true"></i>
+                    <span class="icon-bg" aria-hidden="true"></span>
+                    <div class="icon-ripple"></div>
                 </div>
                 <h3>UI / UX Design</h3>
-                
-                
-            </div>
-
-            <div class="servicesItem">
-                <div class="icon-services">
-                    <i class='bx bxs-party' ></i>
-                    <span></span>
+                <p>Creating intuitive and visually appealing user interfaces that enhance user experience and engagement.</p>
+                <div class="service-icons">
+                    <i class='bx bx-palette'></i>
+                    <i class='bx bx-mobile'></i>
+                    <i class='bx bx-layout'></i>
                 </div>
-                <h3>POSTER DESIGN</h3>
-                
-                
-            </div>
+            </article>
+
+            <article class="servicesItem">
+                <div class="professional-shape shape-3"></div>
+                <div class="icon-services">
+                    <i class='bx bxs-party' aria-hidden="true"></i>
+                    <span class="icon-bg" aria-hidden="true"></span>
+                    <div class="icon-ripple"></div>
+                </div>
+                <h3>Poster Design</h3>
+                <p>Designing compelling visual communications that effectively convey messages and capture attention.</p>
+                <div class="service-icons">
+                    <i class='bx bx-image'></i>
+                    <i class='bx bx-paint'></i>
+                    <i class='bx bx-brush'></i>
+                </div>
+            </article>
         </div>
 
         <div class="proposal">
             <div class="text-box">
-                <span>Innovate & Create</span>
-                <h3>Whether crafting code as a Python Full Stack Developer or designing visuals as a Graphic Designer, I thrive in the intersection of creativity and technology, sculpting digital experiences that captivate, inspire, and drive innovation.</h3>
-                <a href="#contact" class="btn">Contact Me</a>
+                <span class="proposal-tag">
+                    <i class='bx bx-brain'></i>
+                    Innovate & Create
+                    <i class='bx bx-bar-chart-alt-2'></i>
+                </span>
+                <h3>Whether building intelligent AI models, analyzing complex datasets, or designing visuals as a Graphic Designer, I thrive in the intersection of artificial intelligence, data science, and creativity, sculpting innovative solutions that captivate, inspire, and drive technological advancement.</h3>
+                <div class="proposal-icons">
+                    <i class='bx bx-chip'></i>
+                    <i class='bx bx-network-chart'></i>
+                    <i class='bx bx-data'></i>
+                    <i class='bx bx-line-chart'></i>
+                    <i class='bx bx-pie-chart-alt-2'></i>
+                </div>
+                <a href="#contact" class="btn btn-primary">Contact Me</a>
             </div>
-            <img src="img/support.png" class="first">
-        </div>
-
-        <div class="showcase">
-            <img src="shapes/ring.png" class="ring">
-            <img src="shapes/circle.png" class="circle">
-            <img src="shapes/circle.png" class="circle2">
-            <img src="shapes/circle.png" class="circle3">
-            <img src="shapes/half-ring.png" class="half-ring">
+            <img src="img/support.png" class="first" alt="Innovation and creativity illustration" loading="lazy">
         </div>
     </section>
 
-    <section class="portfolio" id="portfolio">
-        <div class="main-text">
-            <h2 class="heading">My WORKS</h2>
-            <span>LOOK IT </span>
+    <section class="portfolio" id="portfolio" aria-label="Portfolio section">
+        <!-- Background Icons -->
+        <div class="section-icons">
+            <div class="section-icon rotate-icon"><i class='bx bx-code-alt'></i></div>
+            <div class="section-icon float-icon"><i class='bx bx-data'></i></div>
+            <div class="section-icon pulse-icon" style="top: 15%; left: 8%; animation-delay: 1s;"><i class='bx bx-brain'></i></div>
+            <div class="section-icon float-icon" style="bottom: 20%; right: 10%; animation-delay: 2s;"><i class='bx bx-bar-chart-alt-2'></i></div>
+            <div class="section-icon rotate-icon" style="top: 40%; right: 5%; animation-delay: 1.5s;"><i class='bx bx-network-chart'></i></div>
+            <div class="section-icon pulse-icon" style="bottom: 10%; left: 5%; animation-delay: 2.5s;"><i class='bx bx-line-chart'></i></div>
         </div>
-        <div class="fillter-buttons">
-            <button class="button mixitup-control-active" data-filter="all">All Work</button>
-            <button class="button" data-filter=".web">PROJECTS</button>
-            <button class="button" data-filter=".uiux">UI/UX Design</button>
-            <button class="button" data-filter=".branding">Branding Design</button>
+        
+        <div class="main-text">
+            <div class="heading-with-icon">
+                <i class='bx bx-folder-open'></i>
+                <h2 class="heading">My Works</h2>
+            </div>
+            <span class="subtitle">Featured Projects</span>
+        </div>
+        <div class="fillter-buttons" role="tablist" aria-label="Portfolio filter">
+            <button class="button mixitup-control-active" data-filter="all" role="tab" aria-selected="true">All Work</button>
+            <button class="button" data-filter=".web" role="tab" aria-selected="false">Projects</button>
+            <button class="button" data-filter=".uiux" role="tab" aria-selected="false">UI/UX Design</button>
+            <button class="button" data-filter=".branding" role="tab" aria-selected="false">Branding Design</button>
         </div>
 
         <div class="portfolio-gallery">
-            <div class="portfolio-box mix uiux">
+            <article class="portfolio-box mix uiux">
+                <div class="portfolio-shape shape-portfolio-1"></div>
                 <div class="portfolio-content">
                     <h3>UI/UX Design</h3>
                     <p>Creating the UI/UX for home automation systems involved seamlessly integrating functionality with user-friendly design, enhancing the convenience and efficiency of controlling smart devices within the home environment.</p>
-                    <a href="https://www.figma.com/file/KBXJnYqDPaIRCqSXilvKD2/smart-home?type=design&node-id=0%3A1&mode=design&t=sXLx0Sr6wtdX6pyD-1" class="readMore">CLICK FOR VIEW</a>
+                    <a href="https://www.figma.com/file/KBXJnYqDPaIRCqSXilvKD2/smart-home?type=design&node-id=0%3A1&mode=design&t=sXLx0Sr6wtdX6pyD-1" 
+                       class="readMore" 
+                       target="_blank" 
+                       rel="noopener noreferrer">View Project <i class='bx bx-link-external' aria-hidden="true"></i></a>
                 </div>
                 <div class="portfolio-img">
-                    <img src="img/portfolio/1.jpg" alt="">
+                    <img src="img/portfolio/1.jpg" alt="Home automation UI/UX design project" loading="lazy">
                 </div>
-            </div>
+            </article>
 
-            <div class="portfolio-box mix web">
+            <article class="portfolio-box mix web">
+                <div class="portfolio-shape shape-portfolio-2"></div>
                 <div class="portfolio-content">
-                    <h3>CHAT BOT</h3>
-                    <p>Developing speech recognition software in Python empowers users to interact with technology using natural language, opening doors to hands-free operation and enhanced accessibility across various applications and industries.</p>
-                    
+                    <h3><i class='bx bx-brain'></i> AI Chatbot</h3>
+                    <p>Developing AI-powered speech recognition and chatbot systems using Python and Machine Learning empowers users to interact with technology using natural language, opening doors to hands-free operation and enhanced accessibility across various applications and industries.</p>
+                    <div class="portfolio-tech-icons">
+                        <i class='bx bx-chip' title="Machine Learning"></i>
+                        <i class='bx bx-network-chart' title="Neural Networks"></i>
+                        <i class='bx bx-data' title="Data Processing"></i>
+                    </div>
                 </div>
                 <div class="portfolio-img">
-                    <img src="img/portfolio/2.jpg" alt="">
+                    <img src="img/portfolio/2.jpg" alt="AI Chatbot project" loading="lazy">
                 </div>
-            </div>
+            </article>
 
-            <div class="portfolio-box mix web">
+            <article class="portfolio-box mix web">
+                <div class="portfolio-shape shape-portfolio-3"></div>
                 <div class="portfolio-content">
-                    <h3>PACKET ANALYSER</h3>
-                    <p>Developing the Network Packet Analyzer project provided invaluable insights into network protocols and traffic analysis, equipping me with the skills to identify and troubleshoot network issues effectively while contributing to the advancement of network security and performance optimization.</p>
-                    
+                    <h3><i class='bx bx-bar-chart-alt-2'></i> Data Analyzer</h3>
+                    <p>Developing data analysis and visualization tools provided invaluable insights into data patterns and trends, equipping me with the skills to identify and analyze complex datasets effectively while contributing to data-driven decision making and performance optimization.</p>
+                    <div class="portfolio-tech-icons">
+                        <i class='bx bx-line-chart' title="Data Visualization"></i>
+                        <i class='bx bx-pie-chart-alt-2' title="Analytics"></i>
+                        <i class='bx bx-trending-up' title="Trend Analysis"></i>
+                    </div>
                 </div>
                 <div class="portfolio-img">
-                    <img src="img/portfolio/3.jpg" alt="">
+                    <img src="img/portfolio/3.jpg" alt="Data Analyzer project" loading="lazy">
                 </div>
-            </div>
+            </article>
 
-
-            <div class="portfolio-box mix web">
+            <article class="portfolio-box mix web">
+                <div class="portfolio-shape shape-portfolio-4"></div>
                 <div class="portfolio-content">
-                    <h3>SMART AUTOMATION</h3>
+                    <h3><i class='bx bx-chip'></i> Smart Automation</h3>
                     <p>Implementing real-time traffic sign detection with voice output revolutionizes road safety by providing instant recognition and auditory feedback of traffic signs to drivers, enhancing situational awareness and promoting safer driving practices.</p>
-                    
+                    <div class="portfolio-tech-icons">
+                        <i class='bx bx-brain' title="AI Processing"></i>
+                        <i class='bx bx-network-chart' title="Computer Vision"></i>
+                        <i class='bx bx-data' title="Real-time Data"></i>
+                    </div>
                 </div>
                 <div class="portfolio-img">
-                    <img src="img/portfolio/4.jpg" alt="">
+                    <img src="img/portfolio/4.jpg" alt="Smart Automation project" loading="lazy">
                 </div>
-            </div>
+            </article>
 
-            <div class="portfolio-box mix uiux">
+            <article class="portfolio-box mix uiux">
+                <div class="portfolio-shape shape-portfolio-5"></div>
                 <div class="portfolio-content">
                     <h3>UI/UX Design</h3>
                     <p>Crafting the UI/UX design for the tea shop involved creating an inviting digital environment that captures the essence of warmth and relaxation, seamlessly guiding customers through a delightful journey of exploring tea varieties and making informed choices.</p>
-                    <a href="https://www.figma.com/file/7fxFXqLIoEdxX2IGbCx3Dp/Ashik-Tea-Final-Design?type=design&node-id=0-1&mode=design" class="readMore">CLICK FOR VIEW</a>
+                    <a href="https://www.figma.com/file/7fxFXqLIoEdxX2IGbCx3Dp/Ashik-Tea-Final-Design?type=design&node-id=0-1&mode=design" 
+                       class="readMore" 
+                       target="_blank" 
+                       rel="noopener noreferrer">View Project <i class='bx bx-link-external' aria-hidden="true"></i></a>
                 </div>
                 <div class="portfolio-img">
-                    <img src="img/portfolio/5.jpg" alt="">
+                    <img src="img/portfolio/5.jpg" alt="Tea shop UI/UX design project" loading="lazy">
                 </div>
-            </div>
+            </article>
 
-            <div class="portfolio-box mix branding">
+            <article class="portfolio-box mix branding">
+                <div class="portfolio-shape shape-portfolio-6"></div>
                 <div class="portfolio-content">
-                    <h3>POSTER DESIGN</h3>
+                    <h3>Poster Design</h3>
                     <p>Designing the poster for Yuuvee Private Limited Touring Agency was an exciting opportunity to blend artistry with marketing strategy, creating a visual masterpiece that entices travelers to embark on unforgettable journeys with the company.</p>
-                    
                 </div>
                 <div class="portfolio-img">
-                    <img src="img/portfolio/6.jpg" alt="">
+                    <img src="img/portfolio/6.jpg" alt="Yuuvee Private Limited poster design" loading="lazy">
                 </div>
-            </div>
+            </article>
         </div>
 
     </section>
 
-    <section class="blog" id="blog">
+    <section class="blog" id="blog" aria-label="Milestones section">
+        <!-- Background Icons -->
+        <div class="section-icons">
+            <div class="section-icon pulse-icon"><i class='bx bx-trophy'></i></div>
+            <div class="section-icon float-icon"><i class='bx bx-award'></i></div>
+            <div class="section-icon rotate-icon" style="top: 25%; left: 8%; animation-delay: 1s;"><i class='bx bx-brain'></i></div>
+            <div class="section-icon pulse-icon" style="bottom: 25%; right: 8%; animation-delay: 2s;"><i class='bx bx-bar-chart-alt-2'></i></div>
+            <div class="section-icon float-icon" style="top: 50%; right: 5%; animation-delay: 1.5s;"><i class='bx bx-chip'></i></div>
+            <div class="section-icon rotate-icon" style="bottom: 15%; left: 5%; animation-delay: 2.5s;"><i class='bx bx-network-chart'></i></div>
+        </div>
+        
         <div class="main-text">
-            <h2 class="heading">Milestones</h2>
-            <span>Highlights</span>
+            <div class="heading-with-icon">
+                <i class='bx bx-trophy'></i>
+                <h2 class="heading">Milestones</h2>
+            </div>
+            <span class="subtitle">Highlights</span>
         </div>
 
         <div class="blog-box swiper mySwiper">
+            <div class="swiper-button-next milestone-nav-next">
+                <i class='bx bx-chevron-right'></i>
+            </div>
+            <div class="swiper-button-prev milestone-nav-prev">
+                <i class='bx bx-chevron-left'></i>
+            </div>
             <div class="cards swiper-wrapper">
-                <div class="card swiper-slide">
+                <article class="card swiper-slide">
+                    <div class="milestone-shape milestone-shape-1"></div>
+                    <div class="milestone-icon-overlay">
+                        <i class='bx bx-brain'></i>
+                        <i class='bx bx-network-chart'></i>
+                    </div>
                     <div class="card-top">
-                        <img src="img/blog/1.jpg" alt="">
+                        <div class="card-image-overlay"></div>
+                        <img src="img/blog/1.jpg" alt="Paper presentation on Neuralink" loading="lazy">
                     </div>
                     <div class="card-info">
-                        <h2>PAPER PRESENTATION</h2>
-                        
+                        <div class="card-badge">
+                            <i class='bx bx-presentation'></i>
+                            <span>Presentation</span>
+                        </div>
+                        <h2><i class='bx bx-brain'></i> Paper Presentation</h2>
                         <p class="excerpt">
                             Presenting on the revolutionary topic of Neuralink at Periyar Maniammai College showcases our commitment to exploring cutting-edge advancements in neuroscience and technology. This opportunity allowed us to delve into the forefront of innovation, sparking discussions and inspiring curiosity among peers about the future of brain-computer interfaces and their potential impact on society.
                         </p>
-                        
+                        <div class="milestone-tech-icons">
+                            <i class='bx bx-chip' title="AI Technology"></i>
+                            <i class='bx bx-network-chart' title="Neural Networks"></i>
+                            <i class='bx bx-data' title="Data Science"></i>
+                        </div>
                     </div>
-                </div>
+                </article>
 
-                <div class="card swiper-slide">
+                <article class="card swiper-slide">
+                    <div class="milestone-shape milestone-shape-2"></div>
+                    <div class="milestone-icon-overlay">
+                        <i class='bx bx-building'></i>
+                        <i class='bx bx-bar-chart-alt-2'></i>
+                    </div>
                     <div class="card-top">
-                        <img src="img/blog/2.jpg" alt="">
+                        <div class="card-image-overlay"></div>
+                        <img src="img/blog/2.jpg" alt="Industry visit to VDart" loading="lazy">
                     </div>
                     <div class="card-info">
-                        <h2>Industry Visit</h2>
-                        
+                        <div class="card-badge">
+                            <i class='bx bx-briefcase'></i>
+                            <span>Industry</span>
+                        </div>
+                        <h2><i class='bx bx-building'></i> Industry Visit</h2>
                         <p class="excerpt">
                             Industry visit to VDart, founded by Sid Ahmed, provided firsthand insights into cutting-edge practices and innovations in the tech sector, enriching my understanding of industry dynamics.
                         </p>
-                        
+                        <div class="milestone-tech-icons">
+                            <i class='bx bx-code-alt' title="Technology"></i>
+                            <i class='bx bx-line-chart' title="Analytics"></i>
+                            <i class='bx bx-network-chart' title="Networking"></i>
+                        </div>
                     </div>
-                </div>
+                </article>
 
-                <div class="card swiper-slide">
+                <article class="card swiper-slide">
+                    <div class="milestone-shape milestone-shape-3"></div>
+                    <div class="milestone-icon-overlay">
+                        <i class='bx bx-award'></i>
+                        <i class='bx bx-trophy'></i>
+                    </div>
                     <div class="card-top">
-                        <img src="img/blog/3.jpg" alt="">
+                        <div class="card-image-overlay"></div>
+                        <img src="img/blog/3.jpg" alt="Certification from DGP of Chennai" loading="lazy">
                     </div>
                     <div class="card-info">
-                        <h2>Proud Moments</h2>
-                        
+                        <div class="card-badge">
+                            <i class='bx bx-medal'></i>
+                            <span>Achievement</span>
+                        </div>
+                        <h2><i class='bx bx-award'></i> Proud Moments</h2>
                         <p class="excerpt">
-                            Received certification from the DGP of Chennai, highlighting commitment to cybersecurity and innovation
+                            Received certification from the DGP of Chennai, highlighting commitment to cybersecurity and innovation.
                         </p>
-                       
+                        <div class="milestone-tech-icons">
+                            <i class='bx bx-shield' title="Security"></i>
+                            <i class='bx bx-lock' title="Cybersecurity"></i>
+                            <i class='bx bx-check-circle' title="Certified"></i>
+                        </div>
                     </div>
-                </div>
+                </article>
 
-                <div class="card swiper-slide">
+                <article class="card swiper-slide">
+                    <div class="milestone-shape milestone-shape-4"></div>
+                    <div class="milestone-icon-overlay">
+                        <i class='bx bx-code-alt'></i>
+                        <i class='bx bx-brain'></i>
+                    </div>
                     <div class="card-top">
-                        <img src="img/blog/4.jpg" alt="">
+                        <div class="card-image-overlay"></div>
+                        <img src="img/blog/4.jpg" alt="TN Police Hackathon finalist" loading="lazy">
                     </div>
                     <div class="card-info">
-                        <h2>TN POLICE Hackathon</h2>
-                        
+                        <div class="card-badge">
+                            <i class='bx bx-trophy'></i>
+                            <span>Hackathon</span>
+                        </div>
+                        <h2><i class='bx bx-code-alt'></i> TN Police Hackathon</h2>
                         <p class="excerpt">
-                            Our team emerged as finalists in the TN Police State Level Hackathon, showcasing our prowess in networking and cybersecurity, and demonstrating our commitment to innovation and safety in the digital realm
+                            Our team emerged as finalists in the TN Police State Level Hackathon, showcasing our prowess in AI, machine learning, and cybersecurity, and demonstrating our commitment to innovation and safety in the digital realm.
                         </p>
-                        
+                        <div class="milestone-tech-icons">
+                            <i class='bx bx-brain' title="AI"></i>
+                            <i class='bx bx-chip' title="ML"></i>
+                            <i class='bx bx-shield' title="Security"></i>
+                        </div>
                     </div>
-                </div>
+                </article>
 
-                <div class="card swiper-slide">
+                <article class="card swiper-slide">
+                    <div class="milestone-shape milestone-shape-5"></div>
+                    <div class="milestone-icon-overlay">
+                        <i class='bx bx-trophy'></i>
+                        <i class='bx bx-bar-chart-alt-2'></i>
+                    </div>
                     <div class="card-top">
-                        <img src="img/blog/5.jpg" alt="">
+                        <div class="card-image-overlay"></div>
+                        <img src="img/blog/5.jpg" alt="Project Expo 2nd prize" loading="lazy">
                     </div>
                     <div class="card-info">
-                        <h2>PROJECT EXPO</h2>
-                        
+                        <div class="card-badge">
+                            <i class='bx bx-medal'></i>
+                            <span>2nd Prize</span>
+                        </div>
+                        <h2><i class='bx bx-trophy'></i> Project Expo</h2>
                         <p class="excerpt">
-                            Securing the 2nd prize at Periyar Maniyammai College highlights our dedication to excellence in the field of technology. This achievement underscores our capability and drive to succeed in the ever-evolving landscape of cybersecurity and networking.
+                            Securing the 2nd prize at Periyar Maniyammai College highlights our dedication to excellence in the field of technology. This achievement underscores our capability and drive to succeed in the ever-evolving landscape of AI, machine learning, and data analytics.
                         </p>
-                       
+                        <div class="milestone-tech-icons">
+                            <i class='bx bx-data' title="Data Science"></i>
+                            <i class='bx bx-line-chart' title="Analytics"></i>
+                            <i class='bx bx-network-chart' title="AI/ML"></i>
+                        </div>
                     </div>
-                </div>
+                </article>
 
-                <div class="card swiper-slide">
+                <article class="card swiper-slide">
+                    <div class="milestone-shape milestone-shape-6"></div>
+                    <div class="milestone-icon-overlay">
+                        <i class='bx bx-code-curly'></i>
+                        <i class='bx bx-chip'></i>
+                    </div>
                     <div class="card-top">
-                        <img src="img/blog/7.jpg" alt="">
+                        <div class="card-image-overlay"></div>
+                        <img src="img/blog/7.jpg" alt="AI & ML Engineering internship at COAPPS" loading="lazy">
                     </div>
                     <div class="card-info">
-                        <h2>Internship</h2>
-                        
+                        <div class="card-badge">
+                            <i class='bx bx-briefcase'></i>
+                            <span>Internship</span>
+                        </div>
+                        <h2><i class='bx bx-code-curly'></i> Internship</h2>
                         <p class="excerpt">
-                            Embarking on a Python Full Stack Development internship with COAPPS signifies my commitment to honing my skills in both front-end and back-end technologies. This opportunity underscores my dedication to mastering the intricacies of web development and reinforces my passion for creating impactful digital solutions.
+                            Embarking on an AI & ML Engineering internship with COAPPS signifies my commitment to honing my skills in machine learning, data analytics, and artificial intelligence technologies. This opportunity underscores my dedication to mastering the intricacies of AI development and reinforces my passion for creating impactful intelligent solutions.
                         </p>
-                        
+                        <div class="milestone-tech-icons">
+                            <i class='bx bx-brain' title="AI"></i>
+                            <i class='bx bx-chip' title="ML"></i>
+                            <i class='bx bx-bar-chart-alt-2' title="Analytics"></i>
+                        </div>
                     </div>
-                </div>
+                </article> 
 
-                <div class="card swiper-slide">
+                <article class="card swiper-slide">
+                    <div class="milestone-shape milestone-shape-7"></div>
+                    <div class="milestone-icon-overlay">
+                        <i class='bx bx-group'></i>
+                        <i class='bx bx-network-chart'></i>
+                    </div>
                     <div class="card-top">
-                        <img src="img/blog/8.jpg" alt="">
+                        <div class="card-image-overlay"></div>
+                        <img src="img/blog/8.jpg" alt="Leading debugging team at college hackathon" loading="lazy" style="object-fit: cover; object-position: center center;">
                     </div>
                     <div class="card-info">
-                        <h2>Organizational skills</h2>
-                        
+                        <div class="card-badge">
+                            <i class='bx bx-group'></i>
+                            <span>Leadership</span>
+                        </div>
+                        <h2><i class='bx bx-group'></i> Organizational Skills</h2>
                         <p class="excerpt">
                             Celebrating the opportunity to lead the debugging team at our college hackathon, I effectively coordinated efforts, resolved technical challenges, and fostered a collaborative atmosphere. This experience not only strengthened my troubleshooting abilities but also showcased my dedication to facilitating a seamless and productive event for all participants.
                         </p>
-                        
+                        <div class="milestone-tech-icons">
+                            <i class='bx bx-code-alt' title="Coding"></i>
+                            <i class='bx bx-bug' title="Debugging"></i>
+                            <i class='bx bx-network-chart' title="Teamwork"></i>
+                        </div>
                     </div>
-                </div> 
+                </article> 
 
-                <div class="card swiper-slide">
+                <article class="card swiper-slide">
+                    <div class="milestone-shape milestone-shape-8"></div>
+                    <div class="milestone-icon-overlay">
+                        <i class='bx bx-run'></i>
+                        <i class='bx bx-trending-up'></i>
+                    </div>
                     <div class="card-top">
-                        <img src="img/blog/6.jpg" alt="">
+                        <div class="card-image-overlay"></div>
+                        <img src="img/blog/6.jpg" alt="8 km marathon completion" loading="lazy">
                     </div>
                     <div class="card-info">
-                        <h2>Dedication to achieving goals</h2>
-                        
+                        <div class="card-badge">
+                            <i class='bx bx-trophy'></i>
+                            <span>Achievement</span>
+                        </div>
+                        <h2><i class='bx bx-run'></i> Dedication to Achieving Goals</h2>
                         <p class="excerpt">
                             Completing the 8 km marathon was a personal triumph, symbolizing my commitment to physical fitness and endurance. Crossing the finish line served as a testament to my perseverance, discipline, and determination to push beyond limits. This accomplishment fuels my motivation to continue challenging myself and striving for excellence in all endeavors.
                         </p>
-                        
+                        <div class="milestone-tech-icons">
+                            <i class='bx bx-trending-up' title="Growth"></i>
+                            <i class='bx bx-target-lock' title="Goals"></i>
+                            <i class='bx bx-check-circle' title="Success"></i>
+                        </div>
                     </div>
-                </div>
+                </article>
 
                 
 
             </div>
         </div>
 
-        <div class="swiper-pagination"></div>
-
-        <div class="showcase">
-            <img src="shapes/ring.png" class="ring">
-            <img src="shapes/second-circle.png" class="second-circle">
-            <img src="shapes/circle.png" class="circle">
-            <img src="shapes/half-ring.png" class="half-ring">
-        </div>
-
+        <div class="swiper-pagination milestone-pagination"></div>
+        <div class="swiper-scrollbar milestone-scrollbar"></div>
     </section>
 
-    <section class="down-box" id="contact">
+    <section class="down-box" id="contact" aria-label="Contact section">
+        <!-- Background Icons -->
+        <div class="section-icons">
+            <div class="section-icon float-icon"><i class='bx bx-brain'></i></div>
+            <div class="section-icon pulse-icon"><i class='bx bx-bar-chart-alt-2'></i></div>
+            <div class="section-icon rotate-icon" style="top: 30%; right: 10%; animation-delay: 1s;"><i class='bx bx-data'></i></div>
+            <div class="section-icon float-icon" style="bottom: 20%; left: 8%; animation-delay: 2s;"><i class='bx bx-line-chart'></i></div>
+        </div>
+        
         <div class="contactSkills">
             <div class="contact-info">
                 <div class="main-text">
-                    <h2 class="heading">Contact Me</h2>
-                    <span>get in touch with me</span>
-                </div>
-                <form action="">
-                    <div class="input-box">
-                        <input type="text" placeholder="ASHIK">
-                        <input type="text" placeholder="KADHAR">
+                    <div class="heading-with-icon">
+                        <i class='bx bx-envelope'></i>
+                        <h2 class="heading">Contact Me</h2>
                     </div>
-                    <br>
-                    <input type="email" placeholder="ashikkadhar.2020@gmail.com"><br><br>
-                    
-                    
-                 
+                    <span class="subtitle">Get In Touch With Me</span>
+                </div>
+                <form action="mailto:ashikkadhar.2020@gmail.com" method="post" enctype="text/plain" aria-label="Contact form">
+                    <div class="input-box">
+                        <input type="text" name="firstName" placeholder="First Name" required aria-label="First name">
+                        <input type="text" name="lastName" placeholder="Last Name" required aria-label="Last name">
+                    </div>
+                    <input type="email" name="email" placeholder="Your Email" required aria-label="Email address">
+                    <textarea name="message" rows="5" placeholder="Your Message" required aria-label="Message"></textarea>
                     <div class="formBtn">
-                        
-                        <a href="mailto:ashikkadhar.2020@gmail.com:" class="btn">Send Message </i></a>
+                        <button type="submit" class="btn btn-primary">Send Message <i class='bx bx-send' aria-hidden="true"></i></button>
                     </div>
                 </form>
             </div>
@@ -459,91 +686,82 @@
                 <div class="container">
                     <div class="skillBox">
                         <div class="main-text">
-                            <h2 class="heading">My Skills</h2>
-                            <span>Let Me Help you</span>
+                            <div class="heading-with-icon">
+                                <i class='bx bx-code-curly'></i>
+                                <h2 class="heading">My Skills</h2>
+                            </div>
+                            <span class="subtitle">Let Me Help You</span>
+                            <div class="skills-badge">
+                                <i class='bx bx-brain'></i>
+                                <span>AI & ML</span>
+                                <i class='bx bx-bar-chart-alt-2'></i>
+                                <span>Data Analytics</span>
+                            </div>
                         </div>
                         <div class="skill-wrap">
                             <div class="skill">
                                 <div class="outer-circle">
                                     <div class="inner-circle">
-                                        <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="180px" height="180px">
+                                        <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="180px" height="180px" aria-hidden="true">
                                             <defs>
-                                                <linearGradient id="GradientColor">
-                                                <stop offset="0%" stop-color="#e91e63" />
-                                                <stop offset="100%" stop-color="#673ab7" />
+                                                <linearGradient id="GradientColor1">
+                                                    <stop offset="0%" stop-color="#8a2be2" />
+                                                    <stop offset="100%" stop-color="#00bfff" />
                                                 </linearGradient>
                                             </defs>
-                                                <circle cx="85" cy="85" r="75" stroke-linecap="round" />
-                                       </svg>
-                                       <h2 class="counter">
-                                        
-                                       </h2>
+                                            <circle cx="85" cy="85" r="75" stroke-linecap="round" stroke="url(#GradientColor1)" />
+                                        </svg>
+                                        <h2 class="counter" aria-label="85 percent">
+                                            <span data-target="85">0</span>%
+                                        </h2>
                                     </div>
                                 </div>
                                 <div class="sk-title">
-                                    Pyhton,Java
+                                    <i class='bx bx-code-alt'></i> Python, ML Libraries
                                 </div>
                             </div>
 
                             <div class="skill">
                                 <div class="outer-circle">
                                     <div class="inner-circle">
-                                        <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="180px" height="180px">
+                                        <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="180px" height="180px" aria-hidden="true">
                                             <defs>
-                                                <linearGradient id="GradientColor">
-                                                <stop offset="0%" stop-color="#e91e63" />
-                                                <stop offset="100%" stop-color="#673ab7" />
+                                                <linearGradient id="GradientColor2">
+                                                    <stop offset="0%" stop-color="#8a2be2" />
+                                                    <stop offset="100%" stop-color="#00bfff" />
                                                 </linearGradient>
                                             </defs>
-                                                <circle cx="85" cy="85" r="75" stroke-linecap="round" />
-                                       </svg>
-                                       
+                                            <circle cx="85" cy="85" r="75" stroke-linecap="round" stroke="url(#GradientColor2)" />
+                                        </svg>
+                                        <h2 class="counter" aria-label="80 percent">
+                                            <span data-target="80">0</span>%
+                                        </h2>
                                     </div>
                                 </div>
                                 <div class="sk-title">
-                                    Web developement
+                                    <i class='bx bx-brain'></i> Machine Learning
                                 </div>
                             </div>
-
 
                             <div class="skill">
                                 <div class="outer-circle">
                                     <div class="inner-circle">
-                                        <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="180px" height="180px">
+                                        <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="180px" height="180px" aria-hidden="true">
                                             <defs>
-                                                <linearGradient id="GradientColor">
-                                                <stop offset="0%" stop-color="#e91e63" />
-                                                <stop offset="100%" stop-color="#673ab7" />
+                                                <linearGradient id="GradientColor3">
+                                                    <stop offset="0%" stop-color="#8a2be2" />
+                                                    <stop offset="100%" stop-color="#00bfff" />
                                                 </linearGradient>
                                             </defs>
-                                                <circle cx="85" cy="85" r="75" stroke-linecap="round" />
-                                       </svg>
-                                       
+                                            <circle cx="85" cy="85" r="75" stroke-linecap="round" stroke="url(#GradientColor3)" />
+                                        </svg>
+                                        <h2 class="counter" aria-label="75 percent">
+                                            <span data-target="75">0</span>%
+                                        </h2>
                                     </div>
                                 </div>
                                 <div class="sk-title">
-                                    Networking
-                                </div>
-                            </div>
-
-
-                            <div class="skill">
-                                <div class="outer-circle">
-                                    <div class="inner-circle">
-                                        <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="180px" height="180px">
-                                            <defs>
-                                                <linearGradient id="GradientColor">
-                                                <stop offset="0%" stop-color="#e91e63" />
-                                                <stop offset="100%" stop-color="#673ab7" />
-                                                </linearGradient>
-                                            </defs>
-                                                <circle cx="85" cy="85" r="75" stroke-linecap="round" />
-                                       </svg>
-                                       
-                                    </div>
-                                </div>
-                                <div class="sk-title">
-                                    UI/UX Design
+                                    <i class='bx bx-bar-chart-alt-2'></i> Data Analytics
                                 </div>
                             </div>
                         </div>
@@ -553,15 +771,25 @@
         </div>
     </section>
 
-    <footer>
-        <p>Copyright © 2024 by <span>ASHIK</span> || All Right Reservd.</p>
+    <footer role="contentinfo">
+        <div class="footer-icons">
+            <i class='bx bx-brain'></i>
+            <i class='bx bx-chip'></i>
+            <i class='bx bx-bar-chart-alt-2'></i>
+            <i class='bx bx-network-chart'></i>
+            <i class='bx bx-data'></i>
+        </div>
+        <p>Copyright © 2024 by <span>Ashik Kadhar</span> | All Rights Reserved.</p>
+        <p class="footer-tagline">
+            <i class='bx bx-code-alt'></i> AI & ML Engineer | Data Analyst <i class='bx bx-line-chart'></i>
+        </p>
     </footer>
 
-    <div id="progress">
+    <button id="progress" aria-label="Scroll to top">
         <span id="progress-value">
-            <i class='bx bxs-chevrons-up' ></i>
+            <i class='bx bxs-chevrons-up' aria-hidden="true"></i>
         </span>
-    </div>
+    </button>
 
     <!-- scroll reveal  -->
     <script src="https://unpkg.com/scrollreveal"></script>
